@@ -1,0 +1,26 @@
+# PowerShell / build artifacts
+*.ps1xml
+*.pssc
+*.psrc
+*.clixml
+*.log
+TestResults/
+coverage/
+output/
+out/
+
+# Exported reports may contain internal inventory identifiers
+*.csv
+*.xlsx
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+*.secret.*
+local.*
